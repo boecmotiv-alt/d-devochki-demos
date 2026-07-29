@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>D-devochki — концепты сайта студии</title>
-<meta name="description" content="Три концепта дизайна сайта для студии ногтевого сервиса D-devochki. Выберите направление." />
+<meta name="description" content="Концепты дизайна сайта для студии ногтевого сервиса D-devochki. Выберите стилистику." />
 <meta name="robots" content="noindex" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,7 +21,7 @@
   body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   a{color:inherit;text-decoration:none}
   img{max-width:100%;display:block}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
   h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;letter-spacing:-0.01em}
   .eyebrow{font-size:.72rem;text-transform:uppercase;letter-spacing:.32em;color:var(--accent);font-weight:700}
   .btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,var(--accent),var(--accent-deep));color:#fff;padding:.9rem 1.8rem;border-radius:100px;font-weight:700;font-size:.9rem;transition:transform .25s,box-shadow .25s;box-shadow:0 12px 34px -12px var(--glow);border:none;cursor:pointer}
@@ -35,14 +35,15 @@
   .brand small{font-family:var(--sans);font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-top:2px}
   .hero h1{font-size:clamp(2.4rem,6vw,4rem);margin:1.1rem auto 1.2rem;max-width:14ch}
   .hero h1 em{font-style:italic;color:var(--accent)}
-  .hero p{color:var(--muted);font-size:1.12rem;max-width:560px;margin:0 auto}
+  .hero p{color:var(--muted);font-size:1.12rem;max-width:600px;margin:0 auto}
 
-  .concepts{padding:2rem 0 5rem}
-  .cgrid{display:grid;gap:1.8rem;grid-template-columns:repeat(4,1fr)}
-  @media(max-width:1080px){.cgrid{grid-template-columns:repeat(2,1fr);max-width:760px;margin:0 auto}}
-  @media(max-width:560px){.cgrid{grid-template-columns:1fr;max-width:420px}}
-  .card{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column}
+  .concepts{padding:2.5rem 0 4rem}
+  .cgrid{display:grid;gap:1.8rem;grid-template-columns:repeat(3,1fr)}
+  @media(max-width:940px){.cgrid{grid-template-columns:1fr;max-width:440px;margin:0 auto}}
+  .card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column}
   .card:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 40px 80px -50px var(--glow)}
+  .card.featured{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+  .feat-badge{position:absolute;top:14px;right:14px;z-index:3;background:linear-gradient(135deg,var(--accent),var(--accent-deep));color:#fff;font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;padding:.4rem .8rem;border-radius:100px;box-shadow:0 8px 20px -8px var(--glow)}
   /* browser mockup */
   .mock{position:relative;aspect-ratio:16/11;overflow:hidden;border-bottom:1px solid var(--line)}
   .mock .bar{position:absolute;top:0;left:0;right:0;height:30px;display:flex;align-items:center;gap:6px;padding:0 12px;z-index:2}
@@ -56,7 +57,6 @@
   /* palette-specific mock skins */
   .m-aurora .bar{background:#140F1C}.m-aurora .ov{background:linear-gradient(180deg,transparent,rgba(20,15,28,.9))}.m-aurora .ov .t{color:#F4EEF9}.m-aurora .ov .s{color:#C77DFF}
   .m-noir .bar{background:#0A0A0C}.m-noir .shot img{filter:grayscale(1) brightness(.7)}.m-noir .ov{background:linear-gradient(180deg,transparent,rgba(10,10,12,.92))}.m-noir .ov .t{font-family:'Manrope';font-weight:800;text-transform:uppercase;letter-spacing:.02em;color:#fff}.m-noir .ov .s{color:#B14BFF}
-  .m-gloss .bar{background:#EFE6F8}.m-gloss .bar i{background:rgba(123,47,192,.3)}.m-gloss .ov{background:linear-gradient(180deg,transparent,rgba(255,255,255,.92))}.m-gloss .ov .t{color:#2B2136}.m-gloss .ov .s{color:#9B4DE0}
   .m-lumen .bar{background:#F7F2EC}.m-lumen .bar i{background:rgba(140,106,158,.32)}.m-lumen .ov{background:linear-gradient(180deg,transparent,rgba(247,242,236,.94))}.m-lumen .ov .t{color:#2A2430;font-family:'Playfair Display',serif;font-style:italic}.m-lumen .ov .s{color:#8C6A9E}
 
   .card-body{padding:1.6rem 1.7rem 1.9rem;display:flex;flex-direction:column;flex:1}
@@ -66,10 +66,20 @@
   .card-body p{color:var(--muted);font-size:.92rem;margin-bottom:1.4rem;flex:1}
   .card-body .btn{width:100%;justify-content:center}
 
-  .note{text-align:center;margin-top:3.5rem;color:var(--muted);font-size:.95rem;max-width:640px;margin-left:auto;margin-right:auto}
-  .note b{color:var(--ink)}
+  /* PRICE + NOTES */
+  .info{margin-top:1rem}
+  .price-tag{display:flex;flex-direction:column;align-items:center;text-align:center;background:linear-gradient(180deg,rgba(199,125,255,.1),transparent);border:1px solid var(--line);border-radius:24px;padding:2.4rem 2rem;max-width:520px;margin:0 auto 2.5rem}
+  .price-tag .pt-label{font-size:.72rem;text-transform:uppercase;letter-spacing:.24em;color:var(--muted);font-weight:700;margin-bottom:.6rem}
+  .price-tag .pt-num{font-family:var(--serif);font-size:3.6rem;font-weight:700;line-height:1;color:var(--ink)}
+  .price-tag .pt-num span{color:var(--accent)}
+  .price-tag .pt-sub{color:var(--muted);font-size:.9rem;margin-top:.8rem}
+  .notes{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:1.2rem}
+  .note-card{display:flex;gap:1rem;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.5rem 1.7rem}
+  .note-card .ic{font-size:1.4rem;flex-shrink:0;line-height:1.3}
+  .note-card p{color:var(--muted);font-size:.96rem}
+  .note-card b{color:var(--ink)}
 
-  footer{border-top:1px solid var(--line);padding:2.5rem 0;text-align:center;color:var(--muted);font-size:.85rem;background:var(--bg2)}
+  footer{border-top:1px solid var(--line);padding:2.5rem 0;text-align:center;color:var(--muted);font-size:.85rem;background:var(--bg2);margin-top:4rem}
   footer b{color:var(--ink)}
 </style>
 </head>
@@ -80,7 +90,7 @@
     <div class="brand">D-devochki<small>Nail studio · Сочи</small></div>
     <span class="eyebrow">Концепты сайта студии</span>
     <h1>Выберите <em>стиль</em> вашего сайта</h1>
-    <p>Мы подготовили три готовых направления дизайна — с вашими реальными работами. Откройте каждое и выберите, что ближе. Финальный сайт соберём в выбранном стиле.</p>
+    <p>Я приготовил для вас несколько направлений дизайна — на ваших реальных работах. Откройте каждое и выберите, что ближе. Финальный сайт я соберу в выбранном стиле.</p>
   </div>
 </div>
 
@@ -89,7 +99,8 @@
     <div class="cgrid">
 
       <!-- LUMEN -->
-      <div class="card">
+      <div class="card featured">
+        <span class="feat-badge">★ Основной вариант</span>
         <a href="lumen/index.html" class="mock m-lumen">
           <div class="bar"><i></i><i></i><i></i></div>
           <div class="shot"><img src="images/w07.webp" alt="Концепт Светлый премиум" /></div>
@@ -98,7 +109,7 @@
         <div class="card-body">
           <div class="swatches"><span style="background:#F7F2EC"></span><span style="background:#8C6A9E"></span><span style="background:#C9B0D6"></span><span style="background:#2A2430"></span></div>
           <h3>Светлый премиум</h3>
-          <p>Тёплый айвори, воздух, тонкий серифный шрифт. «Чисто и дорого». Кликабельные услуги → страницы с работами в шахматном порядке.</p>
+          <p>Тёплый айвори, воздух, тонкий серифный шрифт. «Чисто и дорого». Кликабельные услуги → отдельные страницы с работами и просмотром фото. <b style="color:var(--accent)">Проработан детальнее всего.</b></p>
           <a href="lumen/index.html" class="btn">Открыть демо →</a>
         </div>
       </div>
@@ -113,7 +124,7 @@
         <div class="card-body">
           <div class="swatches"><span style="background:#140F1C"></span><span style="background:#C77DFF"></span><span style="background:#9B4DE0"></span><span style="background:#F4EEF9"></span></div>
           <h3>Aurora</h3>
-          <p>Тёмно-фиолетовый люкс. Мягкое свечение, изящный серифный шрифт, ощущение премиального салона. Ваш фирменный стиль.</p>
+          <p>Тёмно-фиолетовый люкс. Мягкое свечение, изящный серифный шрифт, ощущение премиального салона. Для выбора стилистики.</p>
           <a href="aurora/index.html" class="btn">Открыть демо →</a>
         </div>
       </div>
@@ -128,36 +139,39 @@
         <div class="card-body">
           <div class="swatches"><span style="background:#0A0A0C"></span><span style="background:#B14BFF"></span><span style="background:#E0A6FF"></span><span style="background:#F5F3F7"></span></div>
           <h3>Noir</h3>
-          <p>Смелый чёрно-неоновый. Крупная типографика, чёрно-белые фото с неоновым акцентом. Для тех, кто хочет выделяться.</p>
+          <p>Смелый чёрно-неоновый. Крупная типографика, чёрно-белые фото с неоновым акцентом. Для выбора стилистики.</p>
           <a href="noir/index.html" class="btn">Открыть демо →</a>
-        </div>
-      </div>
-
-      <!-- GLOSS -->
-      <div class="card">
-        <a href="gloss/index.html" class="mock m-gloss">
-          <div class="bar"><i></i><i></i><i></i></div>
-          <div class="shot"><img src="images/w07.webp" alt="Концепт Gloss" /></div>
-          <div class="ov"><div class="t">Красивые ногти —<br>это про заботу</div><div class="s">Gloss</div></div>
-        </a>
-        <div class="card-body">
-          <div class="swatches"><span style="background:#F6F1FB"></span><span style="background:#9B4DE0"></span><span style="background:#FCE7F4"></span><span style="background:#2B2136"></span></div>
-          <h3>Gloss</h3>
-          <p>Светлый и дружелюбный. Глянцевые скругления, мягкие лиловые тона, тёплое настроение. Уютно и по-девичьи.</p>
-          <a href="gloss/index.html" class="btn">Открыть демо →</a>
         </div>
       </div>
 
     </div>
 
-    <p class="note">Все демо — на реальных работах студии. Тексты, цены, телефон и ссылка на запись <b>подставляются ваши</b>. Выбранный концепт дорабатываем до готового сайта с онлайн-записью за <b>7 дней</b>.</p>
+    <div class="info">
+      <div class="price-tag">
+        <span class="pt-label">Готовый сайт под ключ</span>
+        <span class="pt-num">25 000 <span>₽</span></span>
+        <span class="pt-sub">Ваши тексты, цены, телефон и онлайн-запись. Срок — 7 дней.</span>
+      </div>
+
+      <div class="notes">
+        <div class="note-card">
+          <span class="ic">★</span>
+          <p>Больше всего я вложил в <b>первый вариант — «Светлый премиум»</b>: его я проработал ближе всего к готовому сайту. <b>Aurora</b> и <b>Noir</b> я показываю, чтобы вы выбрали <b>стилистику</b>, которая нравится — её и доведу до финала.</p>
+        </div>
+        <div class="note-card">
+          <span class="ic">💡</span>
+          <p>Важно понимать: это демо — примерно <b>10% от того, что будет на вашем сайте</b>. В демо я намеренно не выкладываюсь на все 100% — это заняло бы слишком много времени. На финальном сайте всё будет доведено до идеала: ваши реальные тексты и цены, полный набор фото, онлайн-запись и мелкие детали.</p>
+        </div>
+      </div>
+    </div>
+
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     Демо-концепты сайта для студии <b>D-devochki</b> · Сочи, Московская 18<br>
-    <span style="opacity:.7">Разработка сайтов · подготовлено персонально для вашей студии</span>
+    <span style="opacity:.7">Я подготовил это персонально для вашей студии</span>
   </div>
 </footer>
 
