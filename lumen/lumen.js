@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
       slides[i].classList.add('active');
       if (dots[i]) dots[i].classList.add('active');
     }
-    function reset() { clearInterval(timer); timer = setInterval(function () { go(i + 1); }, 4500); }
+    function reset() { clearInterval(timer); timer = setInterval(function () { go(i + 1); }, 3000); }
     dots.forEach(function (d, idx) { d.addEventListener('click', function () { go(idx); reset(); }); });
     if (slides.length > 1) reset();
   }
