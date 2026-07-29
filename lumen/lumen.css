@@ -15,7 +15,7 @@ img{max-width:100%;display:block}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:.005em}
 .eyebrow{font-family:var(--label);font-size:.74rem;text-transform:uppercase;letter-spacing:.34em;color:var(--accent);font-weight:400}
-.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--ink);color:var(--paper);padding:1rem 2.2rem;border-radius:2px;font-family:var(--label);font-weight:400;font-size:.82rem;text-transform:uppercase;letter-spacing:.16em;transition:background .25s,transform .25s;border:none;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--ink);color:var(--paper);padding:1rem 2.4rem;border-radius:100px;font-family:var(--label);font-weight:400;font-size:.82rem;text-transform:uppercase;letter-spacing:.16em;transition:background .25s,transform .25s;border:none;cursor:pointer}
 .btn:hover{background:var(--accent-deep);transform:translateY(-2px)}
 .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .btn-ghost:hover{background:transparent;border-color:var(--accent);color:var(--accent)}
@@ -44,8 +44,8 @@ nav a.active::after{content:'';position:absolute;left:0;right:0;bottom:-7px;heig
 .hero-meta{display:flex;gap:2.6rem;margin-top:3rem;padding-top:2rem;border-top:1px solid var(--line)}
 .hero-meta .n{font-family:var(--serif);font-size:2.2rem;color:var(--accent);line-height:1}
 .hero-meta small{font-family:var(--label);color:var(--muted);font-size:.76rem;text-transform:uppercase;letter-spacing:.08em}
-.hero-frame{position:relative;padding:14px;background:var(--paper);border:1px solid var(--line)}
-.hero-frame img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-frame{position:relative;padding:14px;background:var(--paper);border:1px solid var(--line);border-radius:28px}
+.hero-frame img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
 .hero-frame::after{content:'D-devochki';position:absolute;bottom:-13px;right:20px;background:var(--cream);padding:0 12px;font-family:var(--label);font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
 
 section{padding:5.5rem 0}
@@ -56,7 +56,7 @@ section{padding:5.5rem 0}
 /* SERVICE CARDS (clickable tiles) */
 .serv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
 @media(max-width:860px){.serv-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto}}
-.serv-card{display:block;background:var(--paper);border:1px solid var(--line);overflow:hidden;transition:transform .3s,box-shadow .3s}
+.serv-card{display:block;background:var(--paper);border:1px solid var(--line);overflow:hidden;border-radius:24px;transition:transform .3s,box-shadow .3s}
 .serv-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -40px rgba(110,78,130,.5)}
 .serv-img{overflow:hidden;aspect-ratio:4/3;position:relative}
 .serv-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
@@ -95,6 +95,26 @@ section{padding:5.5rem 0}
 .check .ph-in .ic{font-size:1.8rem;opacity:.5}
 .check .ph-in span{font-family:var(--label);font-size:.78rem;letter-spacing:.06em}
 
+/* TYPE ROWS (картинка + описание напротив, чередуя — шахматный порядок) */
+.type-list{display:flex;flex-direction:column;gap:5.5rem;max-width:1060px;margin:0 auto}
+.type-row{display:grid;grid-template-columns:1fr 1fr;gap:3.6rem;align-items:center}
+.type-media{position:relative;padding:14px;background:var(--paper);border:1px solid var(--line);border-radius:28px}
+.type-media img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+.type-media .idx{position:absolute;top:-16px;left:26px;background:var(--cream);padding:0 12px;font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--accent)}
+.type-row:nth-child(even) .type-media{order:2}
+.type-info .eyebrow{display:block;margin-bottom:1rem}
+.type-info h2{font-size:clamp(2rem,3.6vw,2.9rem);font-weight:500;margin-bottom:1rem}
+.type-info>p{color:var(--muted);font-size:1.02rem;margin-bottom:1.5rem}
+.type-tags{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.tag{border:1px solid var(--line);border-radius:100px;padding:.5rem 1.1rem;font-family:var(--label);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.type-foot{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.type-price{font-family:var(--serif);font-size:1.8rem;color:var(--accent)}
+.type-price small{display:block;font-family:var(--sans);font-size:.72rem;color:var(--muted)}
+@media(max-width:800px){
+  .type-row{grid-template-columns:1fr;gap:1.8rem}
+  .type-row:nth-child(even) .type-media{order:0}
+}
+
 /* PRICE ROWS */
 .price-wrap{max-width:720px;margin:0 auto}
 .price-row{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
@@ -109,7 +129,7 @@ section{padding:5.5rem 0}
 .why{background:var(--paper)}
 .why-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
 @media(max-width:820px){.why-grid{grid-template-columns:1fr}}
-.why-card{padding:2.2rem;border:1px solid var(--line);background:var(--cream);text-align:center}
+.why-card{padding:2.2rem;border:1px solid var(--line);background:var(--cream);text-align:center;border-radius:20px}
 .why-ic{font-size:1.8rem;color:var(--accent);margin-bottom:1rem}
 .why-card h3{font-size:1.6rem;font-weight:500;margin-bottom:.5rem}
 .why-card p{color:var(--muted);font-size:.93rem}
@@ -118,7 +138,7 @@ section{padding:5.5rem 0}
 .masters-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(3,1fr)}
 @media(max-width:820px){.masters-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.masters-grid{grid-template-columns:1fr}}
-.master{background:var(--paper);border:1px solid var(--line);overflow:hidden;transition:transform .25s}
+.master{background:var(--paper);border:1px solid var(--line);overflow:hidden;border-radius:22px;transition:transform .25s}
 .master:hover{transform:translateY(-5px)}
 .master .ph-av{aspect-ratio:4/5;background:linear-gradient(160deg,var(--sand),var(--paper));display:flex;align-items:center;justify-content:center;position:relative;border-bottom:1px solid var(--line)}
 .master .ph-av .init{font-family:var(--serif);font-size:3.6rem;color:var(--accent);opacity:.5}
