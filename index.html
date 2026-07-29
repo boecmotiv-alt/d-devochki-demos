@@ -79,6 +79,34 @@
   .note-card p{color:var(--muted);font-size:.96rem}
   .note-card b{color:var(--ink)}
 
+  /* CHOICE block */
+  .choice{max-width:680px;margin:0 auto 2.5rem;text-align:center;background:linear-gradient(180deg,rgba(199,125,255,.09),transparent);border:1px solid var(--line);border-radius:22px;padding:2.2rem}
+  .choice h3{font-size:1.7rem;margin-bottom:.7rem}
+  .choice p{color:var(--muted);font-size:1rem;max-width:540px;margin:0 auto}
+  .choice p b{color:var(--accent)}
+
+  /* OFFER block */
+  .offer-head{text-align:center;max-width:620px;margin:3.5rem auto 2rem}
+  .offer-head h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:.9rem 0 .6rem}
+  .offer-head p{color:var(--muted)}
+  .offer-box{background:var(--surface);border:1px solid var(--line);border-radius:26px;overflow:hidden;max-width:760px;margin:0 auto;box-shadow:0 40px 80px -50px #000}
+  .offer-top{padding:2.4rem 2.4rem 2rem;border-bottom:1px dashed var(--line);text-align:center;background:linear-gradient(180deg,rgba(199,125,255,.12),transparent)}
+  .offer-top .price{font-family:var(--serif);font-size:3.4rem;font-weight:700;line-height:1}
+  .offer-top .price span{color:var(--accent)}
+  .offer-top .plabel{font-size:.72rem;text-transform:uppercase;letter-spacing:.24em;color:var(--muted);margin-top:.6rem;font-weight:700}
+  .offer-body{padding:2.2rem 2.4rem}
+  .flist{list-style:none}
+  @media(min-width:640px){.flist{column-count:2;column-gap:2.2rem}}
+  .flist li{display:flex;gap:.7rem;align-items:flex-start;font-size:.94rem;margin-bottom:.85rem;break-inside:avoid}
+  .flist li::before{content:'✓';color:var(--accent);font-weight:800;flex-shrink:0}
+  .flist li b{color:var(--ink)}
+  .after{margin-top:1.8rem;padding:1.6rem 1.8rem;background:var(--bg2);border-radius:18px}
+  .after h4{font-family:var(--sans);font-size:.72rem;text-transform:uppercase;letter-spacing:.22em;color:var(--muted);margin-bottom:1rem;font-weight:700}
+  .after ul{list-style:none;display:grid;gap:.7rem}
+  .after li{display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem}
+  .after li::before{content:'✓';color:var(--accent);font-weight:800;flex-shrink:0}
+  .after b{color:var(--ink)}
+
   footer{border-top:1px solid var(--line);padding:2.5rem 0;text-align:center;color:var(--muted);font-size:.85rem;background:var(--bg2);margin-top:4rem}
   footer b{color:var(--ink)}
 </style>
@@ -147,10 +175,9 @@
     </div>
 
     <div class="info">
-      <div class="price-tag">
-        <span class="pt-label">Готовый сайт под ключ</span>
-        <span class="pt-num">25 000 <span>₽</span></span>
-        <span class="pt-sub">Ваши тексты, цены, телефон и онлайн-запись. Срок — 7 дней.</span>
+      <div class="choice">
+        <h3>Не обязательно выбирать из этих трёх</h3>
+        <p>Если увидите любой понравившийся <b>сайт салона</b> — пришлите ссылку. Сделаю в похожем стиле или возьму оттуда конкретный элемент. Эти демо — точка старта, а не финал.</p>
       </div>
 
       <div class="notes">
@@ -160,7 +187,39 @@
         </div>
         <div class="note-card">
           <span class="ic">💡</span>
-          <p>Важно понимать: это демо — примерно <b>10% от того, что будет на вашем сайте</b>. В демо я намеренно не выкладываюсь на все 100% — это заняло бы слишком много времени. На финальном сайте всё будет доведено до идеала: ваши реальные тексты и цены, полный набор фото, онлайн-запись и мелкие детали.</p>
+          <p>Важно понимать: это демо — примерно <b>10% от того, что будет на вашем сайте</b>. В демо я намеренно не выкладываюсь на все 100% — это заняло бы слишком много времени. На финальном сайте всё будет доведено до идеала: ваши реальные тексты и цены, полный набор фото, запись и мелкие детали.</p>
+        </div>
+      </div>
+
+      <div class="offer-head">
+        <span class="eyebrow">Что входит</span>
+        <h2>Полный сайт под ключ</h2>
+        <p>Вам не нужно ничего настраивать или в чём-то разбираться. Я делаю всё сам — вы получаете готовый работающий сайт.</p>
+      </div>
+      <div class="offer-box">
+        <div class="offer-top">
+          <div class="price">25 000 <span>₽</span></div>
+          <div class="plabel">разово · готовность за 7 дней</div>
+        </div>
+        <div class="offer-body">
+          <ul class="flist">
+            <li>Дизайн: выбор из готовых концептов или по вашему примеру из интернета + ваши идеи</li>
+            <li>Адаптив под телефон — сайт идеально смотрится на любом экране</li>
+            <li>Запись клиентов — встрою вашу запись <b>Dikidi</b> прямо на сайт, или форма заявок на почту и в Telegram</li>
+            <li>Продвижение под поиск (базовое и техническое SEO)</li>
+            <li>Домен на первый год + подключение и запуск</li>
+            <li>Безопасное соединение (замочек 🔒, без пометки «не защищено»)</li>
+            <li>Размещение на моём сервере — первый месяц бесплатно</li>
+            <li>2 пакета правок в процессе создания</li>
+            <li>Готовый сайт за 7 дней</li>
+          </ul>
+          <div class="after">
+            <h4>После запуска</h4>
+            <ul>
+              <li><b>5 правок в первый месяц — бесплатно</b></li>
+              <li><span>Дальше — по договорённости: оставляю сайт у себя или бесплатно переношу на ваш сервер.</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
