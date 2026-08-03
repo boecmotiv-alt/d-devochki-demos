@@ -152,7 +152,8 @@ section{padding:5.5rem 0}
 
 /* BOOK */
 .book{background:var(--ink);color:var(--paper)}
-.book .section-head h2{color:var(--paper)}
+.book .section-head{max-width:880px}
+.book .section-head h2{color:var(--paper);text-wrap:balance}
 .book .section-head p{color:rgba(252,249,245,.65)}
 .book-info{display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;margin-top:2.6rem}
 .book-info .lbl{font-family:var(--label);font-size:.68rem;text-transform:uppercase;letter-spacing:.2em;color:var(--accent-soft)}
